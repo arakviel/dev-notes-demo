@@ -186,7 +186,8 @@ body {
     right: 0;
     background: var(--surface);
     border-bottom: 1px solid var(--border);
-    padding: 12px 20px 18px;
+    padding: 16px 20px 20px;
+    gap: 10px;
   }
 
   .site-nav.open {
